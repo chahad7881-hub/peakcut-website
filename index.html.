@@ -1,1 +1,59 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeakCut - AI Video Clipping</title>
+  <meta name="description" content="PeakCut helps creators turn long videos into short-form clips.">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #10151d;
+      color: #f4f7fb;
+      text-align: center;
+    }
+    main {
+      max-width: 760px;
+      margin: 100px auto;
+      padding: 25px;
+    }
+    h1 {
+      font-size: 52px;
+      color: #36d6c5;
+    }
+    p {
+      color: #b8c3d1;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    a {
+      color: #36d6c5;
+      margin: 12px;
+    }
+    footer {
+      margin-top: 70px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PeakCut</h1>
+    <h2>Turn long videos into short-form clips.</h2>
+    <p>
+      PeakCut is an AI-assisted video editing tool designed
+      to help creators find interesting moments in longer
+      videos and prepare short-form content for social media.
+    </p>
+    <p>
+      Create clips, review your edits, and manage your
+      content workflow in one place.
+    </p>
+    <footer>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
